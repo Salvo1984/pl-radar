@@ -1,27 +1,81 @@
 {
-  "updated_at": "2026-12-09T22:44:07.522122+01:00",
+  "updated_at": "2026-12-10T10:59:06.972760+01:00",
   "source": "ViaggiaTreno (endpoint non ufficiale)",
   "disclaimer": "Orari di stazione, NON stato sbarre o previsione transiti; treni merci non garantiti",
   "stations": [
     {
       "name": "Palma S. Gennaro",
       "code": "S09701",
-      "departures": [],
-      "arrivals": [],
+      "departures": [
+        {
+          "train": "REG 4876",
+          "time": "12:18",
+          "destination": "CASERTA",
+          "origin": "",
+          "delay_minutes": null,
+          "not_departed": true
+        }
+      ],
+      "arrivals": [
+        {
+          "train": "REG 4876",
+          "time": "12:17",
+          "destination": "",
+          "origin": "SALERNO",
+          "delay_minutes": null,
+          "not_departed": true
+        }
+      ],
       "errors": []
     },
     {
       "name": "Nola",
       "code": "S09700",
-      "departures": [],
-      "arrivals": [],
+      "departures": [
+        {
+          "train": "REG 4876",
+          "time": "12:25",
+          "destination": "CASERTA",
+          "origin": "",
+          "delay_minutes": null,
+          "not_departed": true
+        }
+      ],
+      "arrivals": [
+        {
+          "train": "REG 4876",
+          "time": "12:24",
+          "destination": "",
+          "origin": "SALERNO",
+          "delay_minutes": null,
+          "not_departed": true
+        }
+      ],
       "errors": []
     },
     {
       "name": "Sarno",
       "code": "S09702",
-      "departures": [],
-      "arrivals": [],
+      "departures": [
+        {
+          "train": "REG 4876",
+          "time": "12:10",
+          "destination": "CASERTA",
+          "origin": "",
+          "delay_minutes": null,
+          "not_departed": true
+        }
+      ],
+      "arrivals": [
+        {
+          "train": "REG 4876",
+          "time": "12:09",
+          "destination": "",
+          "origin": "SALERNO",
+          "delay_minutes": null,
+          "not_departed": true
+        }
+      ],
       "errors": []
     }
   ]
