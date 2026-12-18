@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:59:41.202070+01:00",
+  "updated_at": "2026-12-18T15:52:43.280491+01:00",
   "source": "ViaggiaTreno (endpoint non ufficiale)",
   "disclaimer": "Orari di stazione, NON stato sbarre o previsione transiti; treni merci non garantiti",
   "stations": [
@@ -8,16 +8,32 @@
       "code": "S09701",
       "departures": [
         {
-          "train": "REG 4873",
-          "time": "08:45",
-          "destination": "SALERNO",
+          "train": "REG 4884",
+          "time": "15:41",
+          "destination": "CASERTA",
           "origin": "",
-          "delay_minutes": -2,
+          "delay_minutes": 10,
           "not_departed": false
         },
         {
-          "train": "REG 4877",
-          "time": "10:14",
+          "train": "REG 4883",
+          "time": "16:14",
+          "destination": "SALERNO",
+          "origin": "",
+          "delay_minutes": 4,
+          "not_departed": false
+        },
+        {
+          "train": "REG 4898",
+          "time": "17:07",
+          "destination": "CASERTA",
+          "origin": "",
+          "delay_minutes": null,
+          "not_departed": true
+        },
+        {
+          "train": "REG 4885",
+          "time": "17:14",
           "destination": "SALERNO",
           "origin": "",
           "delay_minutes": null,
@@ -26,16 +42,32 @@
       ],
       "arrivals": [
         {
-          "train": "REG 4873",
-          "time": "08:44",
+          "train": "REG 4884",
+          "time": "15:40",
           "destination": "",
-          "origin": "CASERTA",
-          "delay_minutes": -2,
+          "origin": "SALERNO",
+          "delay_minutes": 10,
           "not_departed": false
         },
         {
-          "train": "REG 4877",
-          "time": "10:13",
+          "train": "REG 4883",
+          "time": "16:13",
+          "destination": "",
+          "origin": "CASERTA",
+          "delay_minutes": 4,
+          "not_departed": false
+        },
+        {
+          "train": "REG 4898",
+          "time": "17:06",
+          "destination": "",
+          "origin": "BATTIPAGLIA",
+          "delay_minutes": null,
+          "not_departed": true
+        },
+        {
+          "train": "REG 4885",
+          "time": "17:13",
           "destination": "",
           "origin": "CASERTA",
           "delay_minutes": null,
@@ -49,9 +81,33 @@
       "code": "S09700",
       "departures": [
         {
-          "train": "REG 4877",
-          "time": "10:07",
+          "train": "REG 4884",
+          "time": "15:48",
+          "destination": "CASERTA",
+          "origin": "",
+          "delay_minutes": 10,
+          "not_departed": false
+        },
+        {
+          "train": "REG 4883",
+          "time": "16:07",
           "destination": "SALERNO",
+          "origin": "",
+          "delay_minutes": 4,
+          "not_departed": false
+        },
+        {
+          "train": "REG 4885",
+          "time": "17:07",
+          "destination": "SALERNO",
+          "origin": "",
+          "delay_minutes": null,
+          "not_departed": true
+        },
+        {
+          "train": "REG 4898",
+          "time": "17:14",
+          "destination": "CASERTA",
           "origin": "",
           "delay_minutes": null,
           "not_departed": true
@@ -59,10 +115,34 @@
       ],
       "arrivals": [
         {
-          "train": "REG 4877",
-          "time": "10:06",
+          "train": "REG 4884",
+          "time": "15:47",
+          "destination": "",
+          "origin": "SALERNO",
+          "delay_minutes": 10,
+          "not_departed": false
+        },
+        {
+          "train": "REG 4883",
+          "time": "16:06",
           "destination": "",
           "origin": "CASERTA",
+          "delay_minutes": 4,
+          "not_departed": false
+        },
+        {
+          "train": "REG 4885",
+          "time": "17:06",
+          "destination": "",
+          "origin": "CASERTA",
+          "delay_minutes": null,
+          "not_departed": true
+        },
+        {
+          "train": "REG 4898",
+          "time": "17:13",
+          "destination": "",
+          "origin": "BATTIPAGLIA",
           "delay_minutes": null,
           "not_departed": true
         }
@@ -74,16 +154,32 @@
       "code": "S09702",
       "departures": [
         {
-          "train": "REG 4873",
-          "time": "08:53",
-          "destination": "SALERNO",
+          "train": "REG 4884",
+          "time": "15:33",
+          "destination": "CASERTA",
           "origin": "",
-          "delay_minutes": -2,
+          "delay_minutes": 10,
           "not_departed": false
         },
         {
-          "train": "REG 4877",
-          "time": "10:22",
+          "train": "REG 4883",
+          "time": "16:22",
+          "destination": "SALERNO",
+          "origin": "",
+          "delay_minutes": 4,
+          "not_departed": false
+        },
+        {
+          "train": "REG 4898",
+          "time": "16:59",
+          "destination": "CASERTA",
+          "origin": "",
+          "delay_minutes": null,
+          "not_departed": true
+        },
+        {
+          "train": "REG 4885",
+          "time": "17:22",
           "destination": "SALERNO",
           "origin": "",
           "delay_minutes": null,
@@ -92,16 +188,32 @@
       ],
       "arrivals": [
         {
-          "train": "REG 4873",
-          "time": "08:52",
+          "train": "REG 4884",
+          "time": "15:32",
           "destination": "",
-          "origin": "CASERTA",
-          "delay_minutes": -2,
+          "origin": "SALERNO",
+          "delay_minutes": 10,
           "not_departed": false
         },
         {
-          "train": "REG 4877",
-          "time": "10:21",
+          "train": "REG 4883",
+          "time": "16:21",
+          "destination": "",
+          "origin": "CASERTA",
+          "delay_minutes": 4,
+          "not_departed": false
+        },
+        {
+          "train": "REG 4898",
+          "time": "16:58",
+          "destination": "",
+          "origin": "BATTIPAGLIA",
+          "delay_minutes": null,
+          "not_departed": true
+        },
+        {
+          "train": "REG 4885",
+          "time": "17:21",
           "destination": "",
           "origin": "CASERTA",
           "delay_minutes": null,
