@@ -1,33 +1,26 @@
 {
-  "updated_at": "2026-12-18T15:53:10.162070+01:00",
+  "updated_at": "2026-12-18T20:39:25.450365+01:00",
   "source": "ViaggiaTreno / andamentoTreno (API non ufficiale)",
   "diagnostic_only": true,
   "disclaimer": "Dati ferroviari sperimentali. Non indicano posizione GPS, passaggio al PL o stato delle sbarre.",
   "trains": [
     {
-      "train": "REG 4884",
-      "number": "4884",
+      "train": "REG 4891",
+      "number": "4891",
       "ok": false,
       "stops": [],
       "error": "Expecting value: line 1 column 1 (char 0)"
     },
     {
-      "train": "REG 4883",
-      "number": "4883",
+      "train": "REG 4892",
+      "number": "4892",
       "ok": false,
       "stops": [],
       "error": "Expecting value: line 1 column 1 (char 0)"
     },
     {
-      "train": "REG 4898",
-      "number": "4898",
-      "ok": false,
-      "stops": [],
-      "error": "Expecting value: line 1 column 1 (char 0)"
-    },
-    {
-      "train": "REG 4885",
-      "number": "4885",
+      "train": "REG 4893",
+      "number": "4893",
       "ok": false,
       "stops": [],
       "error": "Expecting value: line 1 column 1 (char 0)"
