@@ -1,15 +1,7 @@
 {
-  "updated_at": "2026-12-25T23:08:12.484645+01:00",
+  "updated_at": "2026-12-26T03:34:48.621442+01:00",
   "source": "ViaggiaTreno / andamentoTreno (API non ufficiale)",
   "diagnostic_only": true,
   "disclaimer": "Dati ferroviari sperimentali. Non indicano posizione GPS, passaggio al PL o stato delle sbarre.",
-  "trains": [
-    {
-      "train": "REG 4878",
-      "number": "4878",
-      "ok": false,
-      "stops": [],
-      "error": "HTTP Error 403: Forbidden"
-    }
-  ]
+  "trains": []
 }
