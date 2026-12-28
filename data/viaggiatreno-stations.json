@@ -1,161 +1,27 @@
 {
-  "updated_at": "2026-12-27T21:56:08.202953+01:00",
+  "updated_at": "2026-12-28T01:38:47.080749+01:00",
   "source": "ViaggiaTreno (endpoint non ufficiale)",
   "disclaimer": "Orari di stazione, NON stato sbarre o previsione transiti; treni merci non garantiti",
   "stations": [
     {
       "name": "Palma S. Gennaro",
       "code": "S09701",
-      "departures": [
-        {
-          "train": "REG 4893",
-          "time": "21:47",
-          "destination": "SALERNO",
-          "origin": "",
-          "delay_minutes": 1,
-          "not_departed": false
-        },
-        {
-          "train": "REG 4856",
-          "time": "22:07",
-          "destination": "CASERTA",
-          "origin": "",
-          "delay_minutes": -4,
-          "not_departed": false
-        },
-        {
-          "train": "REG 4858",
-          "time": "23:04",
-          "destination": "CASERTA",
-          "origin": "",
-          "delay_minutes": null,
-          "not_departed": true
-        }
-      ],
-      "arrivals": [
-        {
-          "train": "REG 4893",
-          "time": "21:46",
-          "destination": "",
-          "origin": "CASERTA",
-          "delay_minutes": 1,
-          "not_departed": false
-        },
-        {
-          "train": "REG 4856",
-          "time": "22:06",
-          "destination": "",
-          "origin": "SALERNO",
-          "delay_minutes": -4,
-          "not_departed": false
-        },
-        {
-          "train": "REG 4858",
-          "time": "23:03",
-          "destination": "",
-          "origin": "SALERNO",
-          "delay_minutes": null,
-          "not_departed": true
-        }
-      ],
+      "departures": [],
+      "arrivals": [],
       "errors": []
     },
     {
       "name": "Nola",
       "code": "S09700",
-      "departures": [
-        {
-          "train": "REG 4856",
-          "time": "22:13",
-          "destination": "CASERTA",
-          "origin": "",
-          "delay_minutes": -4,
-          "not_departed": false
-        },
-        {
-          "train": "REG 4858",
-          "time": "23:10",
-          "destination": "CASERTA",
-          "origin": "",
-          "delay_minutes": null,
-          "not_departed": true
-        }
-      ],
-      "arrivals": [
-        {
-          "train": "REG 4856",
-          "time": "22:12",
-          "destination": "",
-          "origin": "SALERNO",
-          "delay_minutes": -4,
-          "not_departed": false
-        },
-        {
-          "train": "REG 4858",
-          "time": "23:09",
-          "destination": "",
-          "origin": "SALERNO",
-          "delay_minutes": null,
-          "not_departed": true
-        }
-      ],
+      "departures": [],
+      "arrivals": [],
       "errors": []
     },
     {
       "name": "Sarno",
       "code": "S09702",
-      "departures": [
-        {
-          "train": "REG 4893",
-          "time": "21:55",
-          "destination": "SALERNO",
-          "origin": "",
-          "delay_minutes": 1,
-          "not_departed": false
-        },
-        {
-          "train": "REG 4856",
-          "time": "22:00",
-          "destination": "CASERTA",
-          "origin": "",
-          "delay_minutes": -4,
-          "not_departed": false
-        },
-        {
-          "train": "REG 4858",
-          "time": "22:56",
-          "destination": "CASERTA",
-          "origin": "",
-          "delay_minutes": null,
-          "not_departed": true
-        }
-      ],
-      "arrivals": [
-        {
-          "train": "REG 4893",
-          "time": "21:54",
-          "destination": "",
-          "origin": "CASERTA",
-          "delay_minutes": 1,
-          "not_departed": false
-        },
-        {
-          "train": "REG 4856",
-          "time": "21:59",
-          "destination": "",
-          "origin": "SALERNO",
-          "delay_minutes": -4,
-          "not_departed": false
-        },
-        {
-          "train": "REG 4858",
-          "time": "22:55",
-          "destination": "",
-          "origin": "SALERNO",
-          "delay_minutes": null,
-          "not_departed": true
-        }
-      ],
+      "departures": [],
+      "arrivals": [],
       "errors": []
     }
   ]
